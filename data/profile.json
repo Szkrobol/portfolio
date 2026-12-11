@@ -1,0 +1,561 @@
+{
+  "meta": {
+    "version": 1,
+    "updated": "2026-12-11",
+    "note": "Jedyne źródło treści. Zmiana tekstu = edycja tego pliku, bez dotykania HTML."
+  },
+  "person": {
+    "name": "Tymoteusz Szkrobol",
+    "initials": "TS",
+    "role": {
+      "pl": "Programista aplikacji webowych",
+      "en": "Web application developer"
+    },
+    "headline": {
+      "pl": "Buduję narzędzia, które robią jedną rzecz dobrze i działają bez serwera.",
+      "en": "I build tools that do one thing well and run without a server."
+    },
+    "positioning": {
+      "pl": "Liczby, raporty i kalkulatory, którym można zaufać: policzone modele, testy, zmierzona wydajność i jasno powiedziane ograniczenia. Bez frameworka, bez bazy, bez zależności, które mogą zniknąć.",
+      "en": "Numbers, reports and calculators you can trust: explicit models, tests, measured performance and clearly stated limits. No framework, no database, no dependencies that can disappear."
+    },
+    "location": {
+      "pl": "Bielsko-Biała, Polska",
+      "en": "Bielsko-Biała, Poland"
+    },
+    "email": "TymoteuszSzkrobol@gmail.com",
+    "github": "https://github.com/Szkrobol",
+    "cvPage": "cv.html",
+    "availability": {
+      "pl": "Otwarty na zlecenia i współpracę",
+      "en": "Open to projects and collaboration"
+    }
+  },
+  "labels": {
+    "pl": {
+      "nav": {
+        "projects": "Projekty",
+        "experience": "Doświadczenie",
+        "skills": "Umiejętności",
+        "education": "Edukacja",
+        "contact": "Kontakt"
+      },
+      "actions": {
+        "cv": "CV w PDF",
+        "print": "Drukuj / zapisz PDF",
+        "email": "Napisz e-mail",
+        "github": "GitHub",
+        "demo": "Demo",
+        "repo": "Kod",
+        "expand": "Rozwiń",
+        "theme": "Motyw jasny",
+        "themeDark": "Motyw ciemny",
+        "lang": "English",
+        "langLabel": "Zmień język na angielski",
+        "back": "Wróć do portfolio",
+        "skip": "Przejdź do treści",
+        "loading": "Wczytywanie treści…",
+        "error": "Nie udało się wczytać data/profile.json. Uruchom stronę przez serwer HTTP (patrz README)."
+      },
+      "sections": {
+        "projects": {
+          "title": "Projekty",
+          "lead": "Każdy wpis to działające demo i publiczny kod. Problemy są prawdziwe, wyniki zmierzone."
+        },
+        "experience": {
+          "title": "Doświadczenie",
+          "lead": "Od briefu do wdrożenia, samodzielnie: projekt, implementacja, testy, publikacja."
+        },
+        "skills": {
+          "title": "Umiejętności",
+          "lead": "To, czego realnie użyłem w tych projektach."
+        },
+        "education": {
+          "title": "Edukacja i samokształcenie",
+          "lead": "Formalne wykształcenie i droga, którą faktycznie przeszedłem."
+        },
+        "contact": {
+          "title": "Kontakt",
+          "lead": "Najszybciej e-mailem. Odpowiadam w ciągu jednego dnia roboczego."
+        }
+      },
+      "project": {
+        "problem": "Problem",
+        "role": "Co zrobiłem",
+        "stack": "Stack",
+        "result": "Wynik",
+        "links": "Linki",
+        "featured": "Wybrane"
+      },
+      "stats": {
+        "projects": "projektów",
+        "demos": "działających demo",
+        "tests": "testów w repo"
+      },
+      "contact": {
+        "email": "E-mail",
+        "github": "GitHub",
+        "location": "Lokalizacja",
+        "availability": "Dostępność",
+        "languages": "Języki"
+      },
+      "cv": {
+        "title": "CV",
+        "summary": "Podsumowanie",
+        "experience": "Doświadczenie",
+        "projects": "Wybrane projekty",
+        "skills": "Umiejętności",
+        "education": "Edukacja",
+        "contact": "Kontakt",
+        "generated": "Wygenerowane z data/profile.json"
+      }
+    },
+    "en": {
+      "nav": {
+        "projects": "Projects",
+        "experience": "Experience",
+        "skills": "Skills",
+        "education": "Education",
+        "contact": "Contact"
+      },
+      "actions": {
+        "cv": "CV as PDF",
+        "print": "Print / save PDF",
+        "email": "Send e-mail",
+        "github": "GitHub",
+        "demo": "Live demo",
+        "repo": "Code",
+        "expand": "Expand",
+        "theme": "Light theme",
+        "themeDark": "Dark theme",
+        "lang": "Polski",
+        "langLabel": "Switch language to Polish",
+        "back": "Back to portfolio",
+        "skip": "Skip to content",
+        "loading": "Loading content…",
+        "error": "Could not load data/profile.json. Serve the page over HTTP (see README)."
+      },
+      "sections": {
+        "projects": {
+          "title": "Projects",
+          "lead": "Every entry is a working demo and public code. The problems are real, the results measured."
+        },
+        "experience": {
+          "title": "Experience",
+          "lead": "From brief to deployment, solo: design, implementation, tests, release."
+        },
+        "skills": {
+          "title": "Skills",
+          "lead": "What I actually used in these projects."
+        },
+        "education": {
+          "title": "Education and self-teaching",
+          "lead": "Formal education and the path I actually took."
+        },
+        "contact": {
+          "title": "Contact",
+          "lead": "E-mail is fastest. I reply within one working day."
+        }
+      },
+      "project": {
+        "problem": "Problem",
+        "role": "What I did",
+        "stack": "Stack",
+        "result": "Result",
+        "links": "Links",
+        "featured": "Selected"
+      },
+      "stats": {
+        "projects": "projects",
+        "demos": "live demos",
+        "tests": "tests in repos"
+      },
+      "contact": {
+        "email": "E-mail",
+        "github": "GitHub",
+        "location": "Location",
+        "availability": "Availability",
+        "languages": "Languages"
+      },
+      "cv": {
+        "title": "CV",
+        "summary": "Summary",
+        "experience": "Experience",
+        "projects": "Selected projects",
+        "skills": "Skills",
+        "education": "Education",
+        "contact": "Contact",
+        "generated": "Generated from data/profile.json"
+      }
+    }
+  },
+  "projects": [
+    {
+      "id": "kalkulator-pompy-ciepla",
+      "name": "Kalkulator pompy ciepła",
+      "year": 2026,
+      "featured": true,
+      "problem": {
+        "pl": "Klient nie wie, jakiej mocy pompę wybrać i czy inwestycja się zwróci. Kalkulatory online kończą na jednej liczbie, bez pokazania założeń.",
+        "en": "A customer does not know which heat pump size to pick or whether it will pay back. Online calculators stop at a single number and hide the assumptions."
+      },
+      "role": {
+        "pl": "Model doboru mocy, SCOP, kosztów rocznych i zwrotu. Raport PDF dla klienta generowany w przeglądarce przez okno druku, bez serwera i bez bibliotek PDF.",
+        "en": "Sizing model, SCOP, annual cost and payback. A customer-facing PDF report generated in the browser through the print dialog, with no server and no PDF library."
+      },
+      "stack": ["HTML", "CSS", "JavaScript", "brak zależności"],
+      "demo": "https://szkrobol.github.io/kalkulator-pompy-ciepla/",
+      "repo": "https://github.com/Szkrobol/kalkulator-pompy-ciepla",
+      "result": {
+        "pl": "35 testów jednostkowych, 30 sprawdzeń w przeglądarce, Lighthouse mobile 100/100/100/100.",
+        "en": "35 unit tests, 30 browser checks, Lighthouse mobile 100/100/100/100."
+      }
+    },
+    {
+      "id": "planer-buskingowy-ma3",
+      "name": "Planer buskingowy grandMA3",
+      "year": 2026,
+      "featured": true,
+      "problem": {
+        "pl": "Ręczne budowanie warstwy buskingowej na konsoli przed każdym wyjściem zajmuje godziny i łatwo się w nim pomylić.",
+        "en": "Building a busking layer by hand on the console before every show takes hours and is easy to get wrong."
+      },
+      "role": {
+        "pl": "Formularz fixture'ów, mapowanie executorów, walidacja patchu, eksport Lua, XML, PDF i ZIP. Własne generatory plików, zero zależności.",
+        "en": "Fixture form, executor mapping, patch validation, Lua, XML, PDF and ZIP export. Hand-written generators, zero dependencies."
+      },
+      "stack": ["HTML", "CSS", "JavaScript", "Lua", "XML"],
+      "demo": "https://szkrobol.github.io/planer-buskingowy-ma3/",
+      "repo": "https://github.com/Szkrobol/planer-buskingowy-ma3",
+      "result": {
+        "pl": "46 testów, Lighthouse mobile 100/100/100/100. Eksport XML opisuje strukturę, nie jest gotowym showfile'em.",
+        "en": "46 tests, Lighthouse mobile 100/100/100/100. The XML export describes the structure, it is not a ready showfile."
+      }
+    },
+    {
+      "id": "abe-showfile-framework",
+      "name": "ABE — framework showfile'ów grandMA3",
+      "year": 2026,
+      "featured": true,
+      "problem": {
+        "pl": "Struktura showfile'a na konsoli powstaje ręcznie i nie da się jej wersjonować ani testować jak kodu.",
+        "en": "A console showfile structure is built by hand and cannot be versioned or tested like code."
+      },
+      "role": {
+        "pl": "Wtyczka w TypeScripcie kompilowana do Lua (TypeScriptToLua): generuje strukturę showfile'a i warstwę buskingową. Architektura warstw, testy, praca przez gałęzie i pull requesty.",
+        "en": "A TypeScript plugin compiled to Lua (TypeScriptToLua) that generates the showfile structure and the busking layer. Layered architecture, tests, work through branches and pull requests."
+      },
+      "stack": ["TypeScript", "Lua", "Node.js", "grandMA3"],
+      "demo": null,
+      "repo": "https://github.com/Szkrobol/ABE-Showfile-Framework",
+      "result": {
+        "pl": "142 testy przechodzą, typecheck bez błędów, build 1,1 MB. Testy na konsoli to osobny, ręczny etap.",
+        "en": "142 tests pass, clean typecheck, 1.1 MB build. On-console testing is a separate manual stage."
+      }
+    },
+    {
+      "id": "ekstraktor-faktur",
+      "name": "Ekstraktor faktur PDF",
+      "year": 2026,
+      "featured": false,
+      "problem": {
+        "pl": "Przepisywanie danych z faktur do arkusza to godziny pracy i literówki w numerach NIP.",
+        "en": "Copying invoice data into a spreadsheet takes hours and produces typos in tax IDs."
+      },
+      "role": {
+        "pl": "Ekstrakcja tekstu przez pdf.js w przeglądarce, heurystyki pól, walidacja NIP, eksport JSON i CSV. Pliki nie opuszczają komputera.",
+        "en": "Text extraction with pdf.js in the browser, field heuristics, tax ID validation, JSON and CSV export. Files never leave the machine."
+      },
+      "stack": ["HTML", "CSS", "JavaScript", "pdf.js"],
+      "demo": "https://szkrobol.github.io/ekstraktor-faktur/",
+      "repo": "https://github.com/Szkrobol/ekstraktor-faktur",
+      "result": null
+    },
+    {
+      "id": "symulator-naglosnienia",
+      "name": "Symulator nagłośnienia",
+      "year": 2026,
+      "featured": false,
+      "problem": {
+        "pl": "Dobór nagłośnienia na salę robi się na ucho, a potem brakuje headroomu albo połowa widowni jest poza pokryciem.",
+        "en": "Picking a PA for a room is done by ear, then headroom runs out or half the audience sits outside the coverage."
+      },
+      "role": {
+        "pl": "Model źródeł, rozkład SPL, pokrycie, opóźnienia delay towers, headroom. Heatmapa rysowana na canvas.",
+        "en": "Source model, SPL distribution, coverage, delay tower timing, headroom. Heatmap drawn on canvas."
+      },
+      "stack": ["HTML", "CSS", "JavaScript", "Canvas"],
+      "demo": "https://szkrobol.github.io/symulator-naglosnienia/",
+      "repo": "https://github.com/Szkrobol/symulator-naglosnienia",
+      "result": null
+    },
+    {
+      "id": "symulator-fire",
+      "name": "Symulator niezależności finansowej",
+      "year": 2026,
+      "featured": false,
+      "problem": {
+        "pl": "Decyzje o niezależności finansowej zapadają na intuicji, bez podatków, inflacji i fazy wypłaty.",
+        "en": "Financial independence decisions are made on intuition, without taxes, inflation or the withdrawal phase."
+      },
+      "role": {
+        "pl": "Projekcje kapitału z inflacją i podatkami, IKE/IKZE, faza wypłaty, wykresy, eksport CSV.",
+        "en": "Capital projections with inflation and taxes, IKE/IKZE wrappers, withdrawal phase, charts, CSV export."
+      },
+      "stack": ["HTML", "CSS", "JavaScript", "Canvas"],
+      "demo": "https://szkrobol.github.io/symulator-fire/",
+      "repo": "https://github.com/Szkrobol/symulator-fire",
+      "result": null
+    },
+    {
+      "id": "kalkulator-rentownosci",
+      "name": "Kalkulator rentowności zlecenia",
+      "year": 2026,
+      "featured": false,
+      "problem": {
+        "pl": "Zlecenie wygląda na opłacalne, dopóki nie policzy się ZUS-u, kosztów i podatku. Wtedy okazuje się, że praca była za darmo.",
+        "en": "A job looks profitable until social contributions, costs and tax are counted. Then it turns out the work was free."
+      },
+      "role": {
+        "pl": "Przychód, koszty, ZUS, podatek, marża i próg opłacalności. Raport PDF bez backendu.",
+        "en": "Revenue, costs, contributions, tax, margin and break-even point. PDF report with no backend."
+      },
+      "stack": ["HTML", "CSS", "JavaScript"],
+      "demo": "https://szkrobol.github.io/kalkulator-rentownosci/",
+      "repo": "https://github.com/Szkrobol/kalkulator-rentownosci",
+      "result": null
+    },
+    {
+      "id": "setlista-timer",
+      "name": "Setlista i timer koncertowy",
+      "year": 2026,
+      "featured": false,
+      "problem": {
+        "pl": "Na scenie nie ma kiedy patrzeć na zegarek, a slot ucieka szybciej, niż się wydaje.",
+        "en": "There is no time to look at a watch on stage, and the slot runs out faster than expected."
+      },
+      "role": {
+        "pl": "PWA: czasy utworów, licznik slotu, alert przed końcem, praca offline na scenie.",
+        "en": "A PWA: track times, slot counter, end warning, offline work on stage."
+      },
+      "stack": ["HTML", "CSS", "JavaScript", "PWA", "Service Worker"],
+      "demo": "https://szkrobol.github.io/setlista-timer/",
+      "repo": "https://github.com/Szkrobol/setlista-timer",
+      "result": null
+    },
+    {
+      "id": "landing-waitlist",
+      "name": "Landing z listą oczekujących",
+      "year": 2026,
+      "featured": false,
+      "problem": {
+        "pl": "Test pomysłu wymaga zbierania zapisów, a nie budowania całego produktu.",
+        "en": "Testing an idea requires collecting sign-ups, not building the whole product."
+      },
+      "role": {
+        "pl": "Statyczny landing, zapis przez Supabase REST z politykami RLS, polityka prywatności, eksport CSV.",
+        "en": "Static landing page, sign-ups through Supabase REST with RLS policies, privacy policy, CSV export."
+      },
+      "stack": ["HTML", "CSS", "JavaScript", "Supabase", "Postgres"],
+      "demo": "https://szkrobol.github.io/landing-waitlist/",
+      "repo": "https://github.com/Szkrobol/landing-waitlist",
+      "result": null
+    },
+    {
+      "id": "generator-grafik",
+      "name": "Generator grafik z szablonów",
+      "year": 2026,
+      "featured": false,
+      "problem": {
+        "pl": "Grafiki OG i okładki robi się ręcznie w edytorze, więc każda wygląda inaczej.",
+        "en": "OG images and covers are made by hand in an editor, so each one looks different."
+      },
+      "role": {
+        "pl": "Szablony HTML renderowane lokalnym Chrome, wsad z pliku CSV, zero chmury i zero abonamentów.",
+        "en": "HTML templates rendered by local Chrome, batch input from CSV, no cloud and no subscriptions."
+      },
+      "stack": ["HTML", "CSS", "Node.js", "Chrome headless"],
+      "demo": "https://szkrobol.github.io/generator-grafik/",
+      "repo": "https://github.com/Szkrobol/generator-grafik",
+      "result": null
+    },
+    {
+      "id": "demo-strony-bielsko",
+      "name": "Demo stron dla lokalnych firm",
+      "year": 2026,
+      "featured": false,
+      "problem": {
+        "pl": "Lokalna firma nie kupi strony, której nie widziała na własne oczy.",
+        "en": "A local business will not buy a website it has never seen."
+      },
+      "role": {
+        "pl": "Zestaw działających demo stron dla firm z Bielska-Białej, gotowych do pokazania na spotkaniu.",
+        "en": "A set of working demo sites for Bielsko-Biała businesses, ready to show in a meeting."
+      },
+      "stack": ["HTML", "CSS", "JavaScript", "GitHub Pages"],
+      "demo": "https://szkrobol.github.io/demo-strony-bielsko/",
+      "repo": "https://github.com/Szkrobol/demo-strony-bielsko",
+      "result": null
+    }
+  ],
+  "experience": [
+    {
+      "period": {
+        "pl": "listopad 2026 — teraz",
+        "en": "November 2026 — present"
+      },
+      "title": {
+        "pl": "Niezależne projekty produktowe",
+        "en": "Independent product work"
+      },
+      "summary": {
+        "pl": "Dziesięć aplikacji zaprojektowanych i wdrożonych od briefu do publicznego demo: kalkulatory, symulatory, PWA i landing z bazą.",
+        "en": "Ten applications designed and shipped from brief to public demo: calculators, simulators, a PWA and a landing page with a database."
+      },
+      "points": {
+        "pl": [
+          "Każdy projekt ma publiczne repo, działające demo, README z ograniczeniami i testy uruchamiane jednym poleceniem.",
+          "Model obliczeniowy jest jawny: założenia, wzory i jednostki widać w interfejsie, nie tylko wynik.",
+          "Wdrożenie przez GitHub Pages, bez serwera i bez płatnych usług."
+        ],
+        "en": [
+          "Every project has a public repo, a working demo, a README with limitations and tests run by one command.",
+          "The model is explicit: assumptions, formulas and units are visible in the interface, not just the result.",
+          "Deployment through GitHub Pages, with no server and no paid services."
+        ]
+      }
+    },
+    {
+      "period": {
+        "pl": "grudzień 2026",
+        "en": "December 2026"
+      },
+      "title": {
+        "pl": "ABE — framework showfile'ów do grandMA3",
+        "en": "ABE — a showfile framework for grandMA3"
+      },
+      "summary": {
+        "pl": "Wtyczka w TypeScripcie kompilowana do Lua, która generuje strukturę showfile'a i warstwę buskingową dla konsoli oświetleniowej.",
+        "en": "A TypeScript plugin compiled to Lua that generates the showfile structure and busking layer for a lighting console."
+      },
+      "points": {
+        "pl": [
+          "142 testy, kontrolowany typecheck i build; praca przez gałęzie i pull requesty z opisem zmian.",
+          "Dokumentacja decyzji i otwartych bramek testowych wymagających fizycznej konsoli."
+        ],
+        "en": [
+          "142 tests, a checked typecheck and build; work through branches and pull requests with change descriptions.",
+          "Documented decisions and the open test gates that require a physical console."
+        ]
+      }
+    }
+  ],
+  "workStyle": {
+    "title": {
+      "pl": "Jak pracuję",
+      "en": "How I work"
+    },
+    "items": {
+      "pl": [
+        "Najpierw pytanie, jaki problem ma zniknąć, potem kod. Brief jest krótki, ale konkretny.",
+        "Każda liczba w interfejsie ma pokazane założenie. Wolę napisać „nie wiadomo”, niż zgadywać.",
+        "Testy i sprawdzenie demo przed publikacją, nie po. Link, który prowadzi do 404, to błąd, nie drobiazg.",
+        "Bez zależności, których nie kontroluję. Projekt ma działać także wtedy, gdy zniknie dowolne zewnętrzne narzędzie."
+      ],
+      "en": [
+        "First the question of which problem should disappear, then the code. The brief is short but concrete.",
+        "Every number in the interface shows its assumption. I would rather write \"unknown\" than guess.",
+        "Tests and a demo check before publishing, not after. A link that leads to a 404 is a bug, not a detail.",
+        "No dependencies I do not control. The project has to keep working even if any external tool disappears."
+      ]
+    }
+  },
+  "skills": [
+    {
+      "group": {
+        "pl": "Frontend",
+        "en": "Frontend"
+      },
+      "items": ["HTML", "CSS", "JavaScript (ES2022)", "Canvas", "PWA", "Service Worker", "WCAG", "File API", "Blob / ZIP"]
+    },
+    {
+      "group": {
+        "pl": "Języki",
+        "en": "Languages"
+      },
+      "items": ["TypeScript", "Python", "C", "C++", "Lua"]
+    },
+    {
+      "group": {
+        "pl": "Dane i formaty",
+        "en": "Data and formats"
+      },
+      "items": ["JSON", "CSV", "XML", "PDF", "pdf.js", "Supabase", "Postgres", "RLS"]
+    },
+    {
+      "group": {
+        "pl": "Narzędzia",
+        "en": "Tooling"
+      },
+      "items": ["Git", "GitHub Actions", "GitHub Pages", "testy bez zależności", "Chrome headless", "Lighthouse"]
+    },
+    {
+      "group": {
+        "pl": "Domena",
+        "en": "Domain"
+      },
+      "items": ["grandMA3", "oświetlenie sceniczne", "nagłośnienie i SPL", "podatki, ZUS, ROI"]
+    }
+  ],
+  "education": {
+    "formal": [],
+    "selfTaught": {
+      "period": {
+        "pl": "2026 — teraz",
+        "en": "2026 — present"
+      },
+      "title": {
+        "pl": "Nauka przez własne projekty",
+        "en": "Learning through my own projects"
+      },
+      "summary": {
+        "pl": "Główna droga: budowanie narzędzi, które mają realnego użytkownika, i domykanie ich do końca — z testami, dokumentacją i wdrożeniem.",
+        "en": "The main path: building tools with a real user and finishing them properly, with tests, documentation and deployment."
+      },
+      "points": {
+        "pl": [
+          "Jedenaście publicznych repozytoriów, dziesięć działających demo.",
+          "Czytanie dokumentacji i specyfikacji zamiast tutoriali: pdf.js, Service Worker, TypeScriptToLua, Supabase RLS.",
+          "Nauka przez ograniczenia: brak frameworka i brak backendu wymuszają zrozumienie, co się dzieje."
+        ],
+        "en": [
+          "Eleven public repositories, ten working demos.",
+          "Reading docs and specs instead of tutorials: pdf.js, Service Worker, TypeScriptToLua, Supabase RLS.",
+          "Learning through constraints: no framework and no backend force an understanding of what is happening."
+        ]
+      }
+    }
+  },
+  "languages": [
+    {
+      "name": {
+        "pl": "Polski",
+        "en": "Polish"
+      },
+      "level": {
+        "pl": "ojczysty",
+        "en": "native"
+      }
+    },
+    {
+      "name": {
+        "pl": "Angielski",
+        "en": "English"
+      },
+      "level": {
+        "pl": "techniczny — dokumentacja, API, praca z kodem",
+        "en": "technical — documentation, APIs, working with code"
+      }
+    }
+  ]
+}
