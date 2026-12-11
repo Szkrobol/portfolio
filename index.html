@@ -1,46 +1,83 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="pl" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfolio i CV</title>
-<meta name="description" content="Jedna strona: projekty, stack, doświadczenie, kontakt. CV w PDF z tego samego źródła HTML.">
+<title>Tymoteusz Szkrobol — portfolio i CV</title>
+<meta name="description" content="Portfolio Tymoteusza Szkrobola: jedenaście projektów z działającymi demami, CV w PDF z tego samego źródła danych. Bez frameworka i bez backendu.">
+<meta name="author" content="Tymoteusz Szkrobol">
 <meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0f14" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f9fc" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://szkrobol.github.io/portfolio/">
+
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Tymoteusz Szkrobol">
+<meta property="og:title" content="Tymoteusz Szkrobol — portfolio i CV">
+<meta property="og:description" content="Narzędzia, które robią jedną rzecz dobrze i działają bez serwera. 11 projektów, 10 działających demo, CV w PDF z jednego źródła danych.">
+<meta property="og:url" content="https://szkrobol.github.io/portfolio/">
+<meta property="og:image" content="https://szkrobol.github.io/portfolio/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tymoteusz Szkrobol — portfolio i CV">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tymoteusz Szkrobol — portfolio i CV">
+<meta name="twitter:description" content="Narzędzia, które robią jedną rzecz dobrze i działają bez serwera.">
+<meta name="twitter:image" content="https://szkrobol.github.io/portfolio/assets/og.png">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/og.png">
 <link rel="stylesheet" href="assets/theme.css">
+<link rel="stylesheet" href="assets/print.css" media="print">
 </head>
 <body>
-<main class="wrap">
-  <header class="hero">
-    <div class="brand"><span class="mark">TS</span> Szkrobol · projekt</div>
-    <h1>Portfolio i CV</h1>
-    <p class="lead">Jedna strona: projekty, stack, doświadczenie, kontakt. CV w PDF z tego samego źródła HTML.</p>
-    <div class="badges">
-      <span class="badge wip">w budowie</span>
-      <span class="badge">bez zależności od Base44</span>
-      <span class="badge">GitHub Pages</span>
-      <span class="badge">MIT</span>
-    </div>
-  </header>
 
-  <section class="card">
-    <h2>Co tu będzie</h2>
-    <p>To jest szkielet repozytorium. Aplikacja powstaje w sesji-orchestratorze, zgodnie z briefem i kryteriami akceptacji.</p>
-    <h3>Dokumenty</h3>
-    <ul>
-      <li><a href="https://github.com/Szkrobol/portfolio/blob/main/BRIEF.md">BRIEF.md</a> — zakres, ekrany, kryteria akceptacji</li>
-      <li><a href="https://github.com/Szkrobol/portfolio/blob/main/README.md">README.md</a> — jak uruchomić i wdrożyć</li>
-      <li><a href="https://github.com/Szkrobol/portfolio/issues/1">Issue #1</a> — zadanie orchestratora</li>
-    </ul>
-    <div class="btn-row">
-      <a class="btn primary" href="https://github.com/Szkrobol/portfolio">Repozytorium</a>
-      <a class="btn" href="https://github.com/Szkrobol/portfolio/blob/main/BRIEF.md">Brief</a>
-    </div>
-  </section>
+<a class="skip-link" href="#main" data-i18n="actions.skip">Przejdź do treści</a>
 
-  <footer>
-    <span>Tymoteusz Szkrobol · 11.12.2026</span>
-    <span>Działa bez Base44: statyczny hosting, zero encji i backendów.</span>
-  </footer>
+<header class="topbar" data-ui>
+  <a class="brand" href="./" aria-label="Tymoteusz Szkrobol — strona główna">
+    <span class="brand-mark" aria-hidden="true">TS</span>
+    <span class="brand-name">Tymoteusz Szkrobol</span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Sekcje strony">
+    <a href="#projekty" data-i18n="nav.projects">Projekty</a>
+    <a href="#doswiadczenie" data-i18n="nav.experience">Doświadczenie</a>
+    <a href="#umiejetnosci" data-i18n="nav.skills">Umiejętności</a>
+    <a href="#edukacja" data-i18n="nav.education">Edukacja</a>
+    <a href="#kontakt" data-i18n="nav.contact">Kontakt</a>
+  </nav>
+  <div class="controls">
+    <button type="button" class="ctl" id="lang-toggle" aria-label="Zmień język na angielski">EN</button>
+    <button type="button" class="ctl" id="theme-toggle" aria-pressed="false" aria-label="Motyw jasny">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+      <span class="ctl-text" data-i18n="actions.theme">Motyw jasny</span>
+    </button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <p class="loading" id="loading" data-i18n="actions.loading">Wczytywanie treści…</p>
+  <noscript>
+    <div class="notice">
+      <p><strong>Ta strona renderuje treść z pliku <code>data/profile.json</code>.</strong> Włącz JavaScript, żeby zobaczyć portfolio. CV w PDF jest dostępne pod adresem <a href="cv.html">cv.html</a>.</p>
+    </div>
+  </noscript>
 </main>
+
+<footer class="site-footer" data-ui>
+  <p><span id="footer-name">Tymoteusz Szkrobol</span> · <span id="footer-updated"></span></p>
+  <p class="muted">
+    <a href="https://github.com/Szkrobol/portfolio" id="footer-repo">Kod tej strony</a> ·
+    <a href="https://github.com/Szkrobol/portfolio/blob/main/BRIEF.md">Brief</a> ·
+    <a href="LICENSE">MIT</a>
+  </p>
+</footer>
+
+<div id="live" class="sr-only" aria-live="polite" role="status"></div>
+
+<script src="assets/lib.js"></script>
+<script src="assets/app.js"></script>
 </body>
 </html>
