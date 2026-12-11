@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV — Tymoteusz Szkrobol</title>
+<meta name="description" content="CV Tymoteusza Szkrobola w formacie do druku. Generowane z tego samego pliku data/profile.json co strona portfolio.">
+<meta name="color-scheme" content="dark light">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://szkrobol.github.io/portfolio/cv.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="CV — Tymoteusz Szkrobol">
+<meta property="og:description" content="CV w formacie do druku, generowane z jednego źródła danych.">
+<meta property="og:url" content="https://szkrobol.github.io/portfolio/cv.html">
+<meta property="og:image" content="https://szkrobol.github.io/portfolio/assets/og.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/theme.css">
+<link rel="stylesheet" href="assets/print.css" media="print">
+</head>
+<body data-view="cv">
+
+<div class="cv-toolbar" data-ui>
+  <a class="btn small ghost" href="index.html" id="cv-back">Wróć do portfolio</a>
+  <span class="cv-toolbar-title">Tymoteusz Szkrobol — CV</span>
+  <span class="cv-toolbar-actions">
+    <button type="button" class="ctl" id="lang-toggle" aria-label="Zmień język na angielski">EN</button>
+    <button type="button" class="ctl" id="theme-toggle" aria-pressed="false" aria-label="Motyw jasny">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+      <span class="ctl-text">Motyw jasny</span>
+    </button>
+    <button type="button" class="btn small primary" id="cv-print">Drukuj / zapisz PDF</button>
+  </span>
+</div>
+
+<main id="main" tabindex="-1" class="cv-wrap">
+  <p class="loading">Wczytywanie CV…</p>
+  <noscript>
+    <div class="notice"><p>CV renderuje się z pliku <code>data/profile.json</code>. Włącz JavaScript, żeby zobaczyć treść.</p></div>
+  </noscript>
+</main>
+
+<div id="live" class="sr-only" aria-live="polite" role="status"></div>
+
+<script src="assets/lib.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+/* print.css — widok wydruku. Dwa zastosowania: CV (cv.html) i awaryjny wydruk strony.
+   Zasady: zero elementów interfejsu, jasne tło, A4, treść w 1–2 stronach. */
+
+@page {
+  size: A4;
+  margin: 11mm 13mm;
+}
+
+@media print {
+  /* Wymuszamy jasny motyw także przy data-theme="dark". */
+  html[data-theme="dark"],
+  html[data-theme="light"],
+  :root {
+    --bg: #ffffff;
+    --bg-glow: transparent;
+    --surface: #ffffff;
+    --surface-2: #f4f6f9;
+    --surface-3: #eef1f5;
+    --border: #d3dae3;
+    --border-strong: #b6c1ce;
+    --text: #0a1017;
+    --text-soft: #1d2833;
+    --muted: #4a5764;
+    --accent: #1a4fa8;
+    --accent-2: #14663a;
+    --shadow: none;
+  }
+
+  html, body {
+    background: #ffffff !important;
+    color: #0a1017 !important;
+    font-size: 9.6pt;
+    line-height: 1.34;
+  }
+
+  /* nic, co jest interfejsem, nie idzie na papier */
+  .topbar,
+  .site-footer,
+  .cv-toolbar,
+  .skip-link,
+  .loading,
+  .actions,
+  .project-links,
+  .chev,
+  .facts,
+  .nav,
+  .controls,
+  [data-ui],
+  noscript {
+    display: none !important;
+  }
+
+  main,
+  .cv-wrap {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  a {
+    color: #0a1017 !important;
+    text-decoration: none !important;
+  }
+
+  .sr-only { display: none !important; }
+
+  /* ---------- wydruk strony portfolio ---------- */
+
+  .hero { padding: 0 0 6mm; }
+  .hero h1 { font-size: 22pt; }
+  .role { font-size: 10pt; color: #1a4fa8; }
+  .headline { font-size: 13pt; margin-top: 3mm; }
+  .positioning { font-size: 10pt; margin-top: 2mm; }
+
+  .section { margin-top: 7mm; }
+  .section-index { display: none; }
+  .section-head { display: block; margin-bottom: 3mm; }
+  .section-head h2 { font-size: 13pt; }
+  .section-lead { font-size: 9.5pt; margin-top: 1mm; }
+
+  .project,
+  .skill-group,
+  .howto {
+    border: 1px solid #d3dae3 !important;
+    background: #ffffff !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+  .project > summary { padding: 3mm 4mm; }
+  .project[open] .project-hint { display: block; }
+  .project-body { padding: 0 4mm 3mm; max-width: none; }
+  .project-name { font-size: 10.5pt; }
+  .chips li { background: #f4f6f9 !important; font-size: 8.5pt; }
+  .label { font-size: 8pt; }
+  .value { font-size: 9.6pt; }
+
+  .job { break-inside: avoid; }
+  .job::before { background: #1a4fa8; }
+  .job-title { font-size: 11pt; }
+  .job-points { font-size: 9.4pt; }
+
+  /* ---------- wydruk CV ---------- */
+
+  body[data-view="cv"] .cv {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0 !important;
+    border-radius: 0;
+    box-shadow: none !important;
+    background: #ffffff !important;
+  }
+
+  body[data-view="cv"] .cv-head {
+    padding-bottom: 2.4mm;
+    margin-bottom: 0;
+  }
+  body[data-view="cv"] .cv-head h1 { font-size: 19pt; }
+  body[data-view="cv"] .cv-role { font-size: 9.6pt; }
+  body[data-view="cv"] .cv-contact { font-size: 9pt; }
+
+  body[data-view="cv"] .cv-block {
+    margin-top: 3.2mm;
+    break-inside: auto;
+  }
+  body[data-view="cv"] .cv-block h2 {
+    font-size: 8.4pt;
+    margin-bottom: 1.8mm;
+    padding-bottom: 1mm;
+    border-bottom: 0.4pt solid #d3dae3;
+  }
+  body[data-view="cv"] .cv-item {
+    margin-bottom: 1.8mm;
+    break-inside: avoid;
+  }
+  body[data-view="cv"] .cv-row h3 { font-size: 9.9pt; }
+  body[data-view="cv"] .cv-period { font-size: 8.4pt; }
+  body[data-view="cv"] .cv-text { font-size: 9.1pt; line-height: 1.34; }
+  body[data-view="cv"] .cv-meta { font-size: 8.2pt; }
+  body[data-view="cv"] .cv-item ul { font-size: 8.9pt; }
+  body[data-view="cv"] .cv-skills { font-size: 8.9pt; }
+  body[data-view="cv"] .cv-skills li { margin: 0.6mm 0; }
+  body[data-view="cv"] .cv-foot { font-size: 7.2pt; margin-top: 2.6mm; padding-top: 2mm; }
+
+  /* Bezpieczniki: nie dziel nagłówków od treści, nie zostawiaj sierot. */
+  h1, h2, h3 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+}
