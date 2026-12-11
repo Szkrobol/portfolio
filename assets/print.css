@@ -72,11 +72,7 @@
   .headline { font-size: 13pt; margin-top: 3mm; }
   .positioning { font-size: 10pt; margin-top: 2mm; }
 
-  .section {
-    margin-top: 7mm;
-    content-visibility: visible !important;
-    contain-intrinsic-size: auto !important;
-  }
+  .section { margin-top: 7mm; }
   .section-index { display: none; }
   .section-head { display: block; margin-bottom: 3mm; }
   .section-head h2 { font-size: 13pt; }

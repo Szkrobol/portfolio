@@ -300,10 +300,6 @@ body:not([data-view="cv"]) main { min-height: 100vh; }
 .section {
   margin-top: clamp(56px, 9vw, 88px);
   scroll-margin-top: 76px;
-  /* Sekcje poza ekranem nie są układane przy pierwszym renderze: krótsze zadanie,
-     szybsza reakcja na klik. Przeglądarka układa je, gdy wchodzą w widok. */
-  content-visibility: auto;
-  contain-intrinsic-size: auto 1100px;
 }
 
 .section-head {
